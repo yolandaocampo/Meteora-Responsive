@@ -1,0 +1,22 @@
+.small-text {
+  font-size: 13px;
+}
+
+.div-perks {
+  width: 325px;
+}
+.bg-lime {
+  color: #daff01;
+}
+
+.btn-purple {
+  background-color: #9353ff !important;
+}
+
+a.btn-purple:hover {
+  background-color: #6c2cd3 !important;
+}
+
+button.btn-purple:hover {
+  background-color: #6c2cd3 !important;
+}

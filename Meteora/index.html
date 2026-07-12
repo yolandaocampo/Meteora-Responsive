@@ -1,0 +1,597 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="shortcut icon"
+      href="./meteora-assets-main/assets/favicon.png"
+      type="image/x-icon"
+    />
+
+    <title>Meteora</title>
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+    />
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+      crossorigin="anonymous"
+    />
+
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-md bg-black navbar-dark">
+      <div class="container-fluid">
+        <a class="navbar-brand" href="#"
+          ><h1 class="m-0">
+            <img
+              class="d-block"
+              src="./meteora-assets-main/assets/logo-meteora.png"
+              alt="Store Meteora Logo"
+            /></h1
+        ></a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarSupportedContent"
+          aria-controls="navbarSupportedContent"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul class="navbar-nav me-auto">
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="#">Home</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="#">Shops</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="#">New</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="#">Sales</a>
+            </li>
+          </ul>
+          <form class="d-flex" role="search">
+            <input
+              class="form-control me-2 rounded-0"
+              type="search"
+              placeholder="Search"
+              aria-label="Search"
+            />
+            <button class="btn btn-outline-light rounded-0" type="submit">
+              Search
+            </button>
+          </form>
+        </div>
+      </div>
+    </nav>
+
+    <div
+      id="carouselExampleCaptions"
+      class="carousel slide pointer-event"
+      data-bs-ride="carousel"
+    >
+      <div class="carousel-indicators">
+        <button
+          type="button"
+          data-bs-target="#carouselExampleCaptions"
+          data-bs-slide-to="0"
+          class="active"
+          aria-current="true"
+          aria-label="Slide 1"
+        ></button>
+        <button
+          type="button"
+          data-bs-target="#carouselExampleCaptions"
+          data-bs-slide-to="1"
+          aria-label="Slide 2"
+        ></button>
+        <button
+          type="button"
+          data-bs-target="#carouselExampleCaptions"
+          data-bs-slide-to="2"
+          aria-label="Slide 3"
+        ></button>
+      </div>
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <img
+            src="./meteora-assets-main/assets/Mobile/banner1-mobile.png"
+            class="img-fluid d-md-none"
+            alt="A female model wearing a vibrant pink outfit, posing against a vibrant purple background."
+          />
+          <img
+            src="./meteora-assets-main/assets/Tablet/banner1-tablet.png"
+            class="img-fluid d-none d-md-block d-xl-none"
+            alt="A female model wearing a vibrant pink outfit, posing against a vibrant purple background."
+          />
+          <img
+            src="./meteora-assets-main/assets/Desktop/banner1-desktop.png"
+            class="w-100 d-none d-xl-block"
+            alt="A female model wearing a vibrant pink outfit, posing against a vibrant purple background."
+          />
+        </div>
+
+        <div class="carousel-item">
+          <img
+            src="./meteora-assets-main/assets/Mobile/banner2-mobile.png"
+            alt="A black female model wearing sunglasses and a black outfit, posing against a vibrant pink background."
+            class="img-fluid d-md-none"
+          />
+          <img
+            src="./meteora-assets-main/assets/Tablet/banner2-tablet.png"
+            class="img-fluid d-none d-md-block d-xl-none"
+            alt="A black female model wearing sunglasses and a black outfit, posing against a vibrant pink background."
+          />
+          <img
+            src="./meteora-assets-main/assets/Desktop/banner2-desktop.png"
+            class="img-fluid d-none d-xl-block"
+            alt="A black female model wearing sunglasses and a black outfit, posing against a vibrant pink background."
+          />
+          <div class="carousel-caption d-none d-md-block">
+            <h2 class="fs-1">TIMELESS COLLECTION</h2>
+            <p class="fs-4">Style and quality to last.</p>
+          </div>
+        </div>
+
+        <div class="carousel-item">
+          <img
+            src="./meteora-assets-main/assets/Mobile/banner3-mobile.png"
+            alt="A black male model waring a white hat with a white outfit, posing against a vibrant orange background."
+            class="img-fluid d-md-none"
+          />
+          <img
+            src="./meteora-assets-main/assets/Tablet/banner3-tablet.png"
+            class="img-fluid d-none d-md-block d-xl-none"
+            alt="A black male model wearing a white hat with a white outfit, posing against a vibrant orange background."
+          />
+          <img
+            src="./meteora-assets-main/assets/Desktop/banner3-desktop.png"
+            class="img-fluid d-none d-xl-block"
+            alt="A black male model wearing a white hat with a white outfit, posing against a vibrant orange background."
+          />
+
+          <div class="carousel-caption d-none d-md-block">
+            <h2 class="fs-1">TIMELESS COLLECTION</h2>
+            <p class="fs-4">High visual impact, low environmental impact!</p>
+          </div>
+        </div>
+      </div>
+
+      <button
+        class="carousel-control-prev"
+        type="button"
+        data-bs-target="#carouselExampleCaptions"
+        data-bs-slide="prev"
+      >
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Previous</span>
+      </button>
+      <button
+        class="carousel-control-next"
+        type="button"
+        data-bs-target="#carouselExampleCaptions"
+        data-bs-slide="next"
+      >
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Next</span>
+      </button>
+    </div>
+
+    <h2 class="text-center my-5">Categories:</h2>
+
+    <div class="container row mx-auto g-4">
+      <div class="col-6 col-md-4 col-xxl-2">
+        <div class="card rounded-0 border-0">
+          <img
+            class="d-block d-md-none"
+            src="./meteora-assets-main/assets/Mobile/categorias/categoria-bolsas.png"
+            alt="A brown leather bag"
+          />
+          <img
+            class="d-none d-md-block d-xl-none"
+            src="./meteora-assets-main/assets/Tablet/categorias/categoria-bolsas.png"
+            alt="A brown leather bag"
+          />
+          <img
+            class="d-none d-xl-block"
+            src="./meteora-assets-main/assets/Desktop/categorias/categoria-bolsa.png"
+            alt="A brown leather bag"
+          />
+          <div class="card-header bg-black text-bg-dark">
+            <p class="text-center">Bags</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-6 col-md-4 col-xxl-2">
+        <div class="card rounded-0 border-0">
+          <img
+            class="d-block d-md-none"
+            src="./meteora-assets-main/assets/Mobile/categorias/categoria-calcados.png"
+            alt="A white sneaker with red,yellow, and blue details"
+          />
+          <img
+            class="d-none d-md-block d-xl-none"
+            src="./meteora-assets-main/assets/Tablet/categorias/categoria-calcados.png"
+            alt="A white sneaker with red,yellow, and blue details"
+          />
+          <img
+            class="d-none d-xl-block"
+            src="./meteora-assets-main/assets/Desktop/categorias/categoria-calcados.png"
+            alt="A white sneaker with red,yellow, and blue details"
+          />
+          <div class="card-header bg-black text-bg-dark">
+            <p class="text-center">Shoes</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-6 col-md-4 col-xxl-2">
+        <div class="card rounded-0 border-0">
+          <img
+            class="d-block d-md-none"
+            src="./meteora-assets-main/assets/Mobile/categorias/categoria-calcas.png"
+            alt="A pile of folded Jeans."
+          />
+          <img
+            class="d-none d-md-block d-xl-none"
+            src="./meteora-assets-main/assets/Tablet/categorias/categoria-calcas.png"
+            alt="A pile of folded Jeans."
+          />
+          <img
+            class="d-none d-xl-block"
+            src="./meteora-assets-main/assets/Desktop/categorias/categoria-calcas.png"
+            alt="A pile of folded Jeans."
+          />
+          <div class="card-header bg-black text-bg-dark">
+            <p class="text-center">Pants</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-6 col-md-4 col-xxl-2">
+        <div class="card rounded-0 border-0">
+          <img
+            class="d-block d-md-none"
+            src="./meteora-assets-main/assets/Mobile/categorias/categoria-camiseta.png"
+            alt="A green t-shirt"
+          />
+          <img
+            class="d-none d-md-block d-xl-none"
+            src="./meteora-assets-main/assets/Tablet/categorias/categoria-camiseta.png"
+            alt="A green t-shirt"
+          />
+          <img
+            class="d-none d-xl-block"
+            src="./meteora-assets-main/assets/Desktop/categorias/categoria-camiseta.png"
+            alt="A green t-shirt"
+          />
+          <div class="card-header bg-black text-bg-dark">
+            <p class="text-center">Shirts</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-6 col-md-4 col-xxl-2">
+        <div class="card rounded-0 border-0">
+          <img
+            class="d-block d-md-none"
+            src="./meteora-assets-main/assets/Mobile/categorias/categoria-casacos.png"
+            alt="A brown Jacket."
+          />
+          <img
+            class="d-none d-md-block d-xl-none"
+            src="./meteora-assets-main/assets/Tablet/categorias/categoria-casacos.png"
+            alt="A brown Jacket."
+          />
+          <img
+            class="d-none d-xl-block"
+            src="./meteora-assets-main/assets/Desktop/categorias/categoria-casacos.png"
+            alt="A brown Jacket."
+          />
+          <div class="card-header bg-black text-bg-dark">
+            <p class="text-center">Jackets</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-6 col-md-4 col-xxl-2">
+        <div class="card rounded-0 border-0">
+          <img
+            class="d-block d-md-none"
+            src="./meteora-assets-main/assets/Mobile/categorias/categoria-oculos.png"
+            alt="A pair of sunglasses"
+          />
+          <img
+            class="d-none d-md-block d-xl-none"
+            src="./meteora-assets-main/assets/Tablet/categorias/categoria-oculos.png"
+            alt="A pair of sunglasses"
+          />
+          <img
+            class="d-none d-xl-block"
+            src="./meteora-assets-main/assets/Desktop/categorias/categoria-oculos.png"
+            alt="A pair of sunglasses"
+          />
+          <div class="card-header bg-black text-bg-dark">
+            <p class="text-center">Glasses</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <h2 class="text-center my-5">Popular Categories</h2>
+
+    <div class="container row mx-auto g-5">
+      <div class="col-12 col-md-6 col-xl-4">
+        <div class="card">
+          <img
+            class="d-block d-md-none"
+            src="./meteora-assets-main/assets/Mobile/produtos/camiseta.png"
+            alt="A white male model using a black beannie mustard-like shirt and wearing black pants, posing against a gray wall."
+          />
+          <img
+            class="d-none d-md-block d-xl-none"
+            src="./meteora-assets-main/assets/Tablet/produtos/camiseta.png"
+            alt="A white male model using a black beannie mustard-like shirt and wearing black pants, posing against a gray wall."
+          />
+          <img
+            class="d-none d-xl-block"
+            src="./meteora-assets-main/assets/Desktop/produtos/camiseta.png"
+            alt="A white male model using a black beannie mustard-like shirt and wearing black pants, posing against a gray wall."
+          />
+          <div class="card-body">
+            <h2 class="card-title fw-bold">Comfort T-Shirt</h2>
+            <p class="card-text">
+              Multiple colors and sizes. 100% cotton fabric, cool and breathable
+              for the summer. Unisex fit.
+            </p>
+            <p class="fw-bold">$70,00</p>
+            <a href="#" class="btn btn-primary btn-purple rounded-0 border-0"
+              >See More</a
+            >
+          </div>
+        </div>
+      </div>
+
+      <div class="col-12 col-md-6 col-xl-4">
+        <div class="card">
+          <img
+            class="d-block d-md-none"
+            src="./meteora-assets-main/assets/Mobile/produtos/calca.png"
+            alt="A black female model with dreadlocks using a brown shirt with black patterns and beige pants, posing on a open field with dry grass."
+          />
+          <img
+            class="d-none d-md-block d-xl-none"
+            src="./meteora-assets-main/assets/Tablet/produtos/calca.png"
+            alt="A black female model with dreadlocks using a brown shirt with black patterns and beige pants, posing on a open field with dry grass."
+          />
+          <img
+            class="d-none d-xl-block"
+            src="./meteora-assets-main/assets/Desktop/produtos/calca.png"
+            alt="A black female model with dreadlocks using a brown shirt with black patterns and beige pants, posing on a open field with dry grass."
+          />
+          <div class="card-body">
+            <h2 class="card-title fw-bold">Tailored Trousers</h2>
+            <p class="card-text">
+              Linen wide-leg tailored trousers. A piece for a lifetime!
+            </p>
+            <p class="fw-bold">$180,00</p>
+            <a href="#" class="btn btn-primary btn-purple rounded-0 border-0"
+              >See More</a
+            >
+          </div>
+        </div>
+      </div>
+
+      <div class="col-12 col-md-6 col-xl-4">
+        <div class="card">
+          <img
+            class="d-block d-md-none"
+            src="./meteora-assets-main/assets/Mobile/produtos/tenis.png"
+            alt="A white sneaker standing on a whater surface reflecting the shoe."
+          />
+          <img
+            class="d-none d-md-block d-xl-none"
+            src="./meteora-assets-main/assets/Tablet/produtos/tenis.png"
+            alt="A white sneaker standing on a whater surface reflecting the shoe."
+          />
+          <img
+            class="d-none d-xl-block"
+            src="./meteora-assets-main/assets/Desktop/produtos/tenis.png"
+            alt="A white sneaker standing on a whater surface reflecting the shoe."
+          />
+          <div class="card-body">
+            <h5 class="card-title fw-bold">Chunky Sneakers</h5>
+            <p class="card-text">
+              Casual sneakers with a platform sole and robust design. Unisex
+              model.
+            </p>
+            <p class="fw-bold">$250,00</p>
+            <a href="#" class="btn btn-primary btn-purple rounded-0 border-0"
+              >See More</a
+            >
+          </div>
+        </div>
+      </div>
+
+      <div class="col-12 col-md-6 col-xl-4">
+        <div class="card">
+          <img
+            class="d-block d-md-none"
+            src="./meteora-assets-main/assets/Mobile/produtos/jaqueta-jeans.png"
+            alt="A black male model wearing a black beanie and using a blue jeans jacket, posing on a gray wall."
+          />
+          <img
+            class="d-none d-md-block d-xl-none"
+            src="./meteora-assets-main/assets/Tablet/produtos/jaqueta-jeans.png"
+            alt="A black male model wearing a black beanie and using a blue jeans jacket, posing on a gray wall."
+          />
+          <img
+            class="d-none d-xl-block"
+            src="./meteora-assets-main/assets/Desktop/produtos/jaqueta-jeans.png"
+            alt="A black male model wearing a black beanie and using a blue jeans jacket, posing on a gray wall."
+          />
+          <div class="card-body">
+            <h5 class="card-title fw-bold">Denim Jacket</h5>
+            <p class="card-text">
+              Unisex oversized denim jacket with a suede collar. Timeless and
+              authentic!
+            </p>
+            <p class="fw-bold">$150,00</p>
+            <a href="#" class="btn btn-primary btn-purple rounded-0 border-0"
+              >See More</a
+            >
+          </div>
+        </div>
+      </div>
+
+      <div class="col-12 col-md-6 col-xl-4">
+        <div class="card">
+          <img
+            class="d-block d-md-none"
+            src="./meteora-assets-main/assets/Mobile/produtos/oculos.png"
+            alt="A black male model with blond hair, wearing round glasses and a white t-shirt, posing against a white background."
+          />
+          <img
+            class="d-none d-md-block d-xl-none"
+            src="./meteora-assets-main/assets/Tablet/produtos/oculos.png"
+            alt="A black male model with blond hair, wearing round glasses and a white t-shirt, posing against a white background."
+          />
+          <img
+            class="d-none d-xl-block"
+            src="./meteora-assets-main/assets/Desktop/produtos/oculos.png"
+            alt="A black male model with blond hair, wearing round glasses and a white t-shirt, posing against a white background."
+          />
+          <div class="card-body">
+            <h5 class="card-title fw-bold">Round Glasses</h5>
+            <p class="card-text">
+              Graphite metal frame with rounded lenses. A foolproof choice!
+            </p>
+            <p class="fw-bold">$120,00</p>
+            <a href="#" class="btn btn-primary btn-purple rounded-0 border-0"
+              >See More</a
+            >
+          </div>
+        </div>
+      </div>
+
+      <div class="col-12 col-md-6 col-xl-4">
+        <div class="card">
+          <img
+            class="d-block d-md-none"
+            src="./meteora-assets-main/assets/Mobile/produtos/bolsa.png"
+            alt="A female model wearing a long brown coat wearing white shirt and black pants, holding a camel-colored bag, posing against a beige wall."
+          />
+          <img
+            class="d-none d-md-block d-xl-none"
+            src="./meteora-assets-main/assets/Tablet/produtos/bolsa.png"
+            alt="A female model wearing a long brown coat wearing white shirt and black pants, holding a camel-colored bag, posing against a beige wall."
+          />
+          <img
+            class="d-none d-xl-block"
+            src="./meteora-assets-main/assets/Desktop/produtos/bolsa.png"
+            alt="A female model wearing a long brown coat wearing white shirt and black pants, holding a camel-colored bag, posing against a beige wall."
+          />
+          <div class="card-body">
+            <h5 class="card-title fw-bold">The Essential Bag</h5>
+            <p class="card-text">
+              Camel-colored bag in high-durability synthetic leather. The
+              perfect companion for life!
+            </p>
+            <p class="fw-bold">$120,00</p>
+            <a href="#" class="btn btn-primary btn-purple rounded-0 border-0"
+              >See More</a
+            >
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <section class="pb-4 bg-black text-bg-dark">
+      <h2 class="my-4 text-center LimeGreen">Check out our shopping perks</h2>
+
+      <div
+        class="d-flex flex-column flex-lg-row align-items-center justify-content-center gap-3 px-3"
+      >
+        <div class="div-perks d-flex">
+          <div><i class="bi bi-x-diamond fs-1 bg-lime"></i></div>
+          <div class="ms-3">
+            <div class="bg-lime">PAY WITH ZELLE</div>
+            <div class="small-text my-2">
+              Get 5% OFF when you pay with Zelle
+            </div>
+          </div>
+        </div>
+
+        <div class="div-perks d-flex">
+          <div><i class="bi bi-arrow-repeat fs-1 bg-lime"></i></div>
+          <div class="ms-3">
+            <div class="bg-lime">FREE RETURNS & EXCHANGES</div>
+            <div class="small-text my-2">
+              Feel free to exchange within 30 days.
+            </div>
+          </div>
+        </div>
+
+        <div class="div-perks d-flex">
+          <div><i class="bi bi-flower1 fs-1 bg-lime"></i></div>
+          <div class="ms-3">
+            <div class="bg-lime">SUSTAINABILITY</div>
+            <div class="small-text my-2">
+              Eco-friendly fashion with a conscience.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <form class="border border-secondary my-3 p-3 text-center">
+      <h2>
+        Get exclusive offers, updates, and 10% OFF your first purchase. Join us!
+      </h2>
+      <div class="input-group my-3">
+        <input
+          type="email"
+          placeholder="Type your e-mail"
+          aria-label="Type your e-mail"
+          aria-describedby="button-addon2"
+          class="form-control border-secondary rounded-0"
+        />
+        <button
+          type="button"
+          class="btn btn-primary btn-purple rounded-0 border-0"
+          id="button-addon2"
+        >
+          Enviar
+        </button>
+      </div>
+    </form>
+
+    <footer class="text-center bg-black text-white">
+      <p class="py-3">
+        2023 &copy; Developed by Alura | Fictional project for non-commercial
+        purposes.
+      </p>
+    </footer>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>
